@@ -1,0 +1,6 @@
+//如果要计算第N项，将ring.cpp 的第13行的宏 goal 的值 改为N ，之后再进行编译。
+编译：
+g++ ./ring.cpp -o ./ring.out -lpthread
+得到ring.out
+运行：
+./ring.out

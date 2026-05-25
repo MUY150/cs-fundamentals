@@ -1,0 +1,5 @@
+# test_word='爱睡'
+    # if test_word in dictionary:
+    #     print(test_word,"zai")
+    # else:
+    #     print(test_word,"buzai")
